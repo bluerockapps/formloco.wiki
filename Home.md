@@ -36,15 +36,16 @@ Forms shared as “Admin” are actually copied to the user’s local indexDB st
 Forms can only be shared if they have been published. As mentioned above, shared “Admin” forms are copied to the local indexDB. If the owner of the decides to un-publish the form, the form will be removed from shared user’s libraries upon their next sign in.
 
 ## API
-The API consists of five microservices; Auth, File, Form, User and Email.  https://en.wikipedia.org/wiki/Microservices
+The API consists of five microservices; Auth, File, Form, User and Email.  [Microservices Wiki](https://en.wikipedia.org/wiki/Microservices target="blank")
 
-The API serves the frontend app, as well as being available for third-party public consumption. In terms of the frontend, each microservice has a corresponding client-side CRUD service.
+The API serves the frontend app, as well as being available for third-party public consumption. In terms of the frontend, each microservice has a corresponding client-side CRUD service. For more information see the [API Docs](https://github.com/bluerockapps/formloco/wiki/API)
+
 
 ## Databases
 The system employs two databases, a central store and a local store. The central store runs PostgreSQL, while the local store runs indexDB. 
 
 The central store has two categories of data, master data and tenant data. Master data is the data used to run the system. This is comprised of user information, share details and tenant information. Tenant data is comprised of form meta-data, and the form data collected. Each tenant is setup with their own database, making them more secure as well as more maintainable. Tenant databases are created dynamically upon signing up to the system.
   
-The local indexDB database is used to store form meta-data and form data when not signed in. Upon signing in form meta-data and form data is synchronized with the central store. In. addition, the “Auth” microservice checks to see if anyone has shared and forms with you. If found the shared forms will show up in your form library or in your launch pad or both.
+The local indexDB database is used to store form meta-data and form data when not signed in. Upon signing in form meta-data and form data is synchronized with the central store. In. addition, the “Auth” microservice checks to see if anyone has shared and forms with you. If found the shared forms will show up in your form library or in your launch pad or both. For more information see the [Database Docs](https://github.com/bluerockapps/formloco/wiki/Database)
 
 
