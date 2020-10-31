@@ -19,6 +19,8 @@ The system is comprised of three parts; Frontend, API and Databases. The fronten
 ## Frontend
 The frontend consists four main functional areas; a form library, the designer, data and sharing. For more information see the [Frontend Docs](https://github.com/bluerockapps/formloco/wiki/Frontend)
 
+The frontend is device aware and responsive. To that end there are two layout profiles built into the app, desktop and phone. The desktop profile offers all aspects of the app, while the phone profile run launch pad only.
+
 ### Form Library
 The form library catalogs your forms so that you can easily create and manage your forms. Each form is represented by a card. Forms are launched and post data to the database. Forms can be published, edited and shared easily and quickly from the library.
 
