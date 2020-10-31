@@ -17,7 +17,7 @@ The system ships with email/password authentication as well as Google, Facebook 
 The system is comprised of three parts; Frontend, API and Databases. The frontend is an Angular app (https://angular.io/). The API is built using NodeJS (https://nodejs.org/en/). The system employs two databases is PostgreSQL (https://www.postgresql.org/) is used for the central data store, while indexDB (https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API) is used for offline storage.  
 
 ## The Frontend
-The frontend consists four main components; a form library, a form designer, form data and sharing. [My Awesome Wiki](../../wiki)
+The frontend consists four main components; a form library, a form designer, form data and sharing. [Frontend Docs](https://github.com/bluerockapps/formloco/wiki/Frontend)
 
 ## Form Library
 The form library catalogs your forms so that you can easily create and manage your forms. Each form is represented by a card. Forms are launched and post data to the database. Forms can be published, edited and shared easily and quickly from the library.
