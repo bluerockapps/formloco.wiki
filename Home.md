@@ -6,10 +6,10 @@ Formloco is an attempt to provide an open-source platform for the creation, shar
 To my knowledge, all libraries used in this project use MIT (https://opensource.org/licenses/MIT) or Apache (https://www.apache.org/licenses/LICENSE-2.0) or other similar licensing approaches.
 
 ## Deployment
-This project has been written so that it can be easily deployed and maintained. It can be deployed on Windows, Linux, Apple operating systems or on a cloud provider of your choice.
+This project has been written to be easily deployed and maintained. It can be deployed on Windows, Linux, Apple operating systems or on a cloud provider of your choice. For more information see the [Deployment Docs](https://github.com/bluerockapps/formloco/wiki/Deployment)
 
 ## Security
-The system using token-based security built based on OAuth. For more information please refer to the documentation attached to the “auth” microservice in the GitHub repo. 
+The system using token-based security built based on OAuth. For more information see the [Security Docs](https://github.com/bluerockapps/formloco/wiki/Security)
 
 The system ships with email/password authentication as well as Google, Facebook and Microsoft sign-up and authentication. In order for the third-party authentication strategies to work each provider will need to be setup and their corresponding settings need to be added to the frontend. Third-party authentication is easy turned off, if required.
 
@@ -17,7 +17,7 @@ The system ships with email/password authentication as well as Google, Facebook 
 The system is comprised of three parts; Frontend, API and Databases. The frontend is an Angular app (https://angular.io/). The API is built using NodeJS (https://nodejs.org/en/). The system employs two databases is PostgreSQL (https://www.postgresql.org/) is used for the central data store, while indexDB (https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API) is used for offline storage.  
 
 ## Frontend
-The frontend consists four main functional areas; a form library, the designer, data and sharing. For more information on exactly how the frontend code works and is put together see the [Frontend Docs](https://github.com/bluerockapps/formloco/wiki/Frontend)
+The frontend consists four main functional areas; a form library, the designer, data and sharing. For more information see the [Frontend Docs](https://github.com/bluerockapps/formloco/wiki/Frontend)
 
 ### Form Library
 The form library catalogs your forms so that you can easily create and manage your forms. Each form is represented by a card. Forms are launched and post data to the database. Forms can be published, edited and shared easily and quickly from the library.
