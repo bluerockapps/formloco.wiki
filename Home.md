@@ -36,7 +36,7 @@ Forms shared as “Admin” are actually copied to the user’s local indexDB st
 Forms can only be shared if they have been published. As mentioned above, shared “Admin” forms are copied to the local indexDB. If the owner of the decides to un-publish the form, the form will be removed from shared user’s libraries upon their next sign in.
 
 ## API
-The API consists of five microservices; Auth, File, Form, User and Email.  [Microservices Wiki](https://en.wikipedia.org/wiki/Microservices target="blank")
+The API consists of five microservices; Auth, File, Form, User and Email.  [Microservices Wiki](https://en.wikipedia.org/wiki/Microservices)
 
 The API serves the frontend app, as well as being available for third-party public consumption. In terms of the frontend, each microservice has a corresponding client-side CRUD service. For more information see the [API Docs](https://github.com/bluerockapps/formloco/wiki/API)
 
