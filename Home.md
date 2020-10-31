@@ -25,7 +25,7 @@ The form library catalogs your forms so that you can easily create and manage yo
 ### Designer
 The form designer is a drag-n-drop interface that ships with 11 form widgets. Widgets are dragged onto the canvas where they can be organized and customized. No programming customization is accomplished by tailoring widget properties that affect how the widget looks, runs and functions. The form designer is built to be extendable, other widgets can be added by following the design patterns of the existing widgets.
 
-### Databases
+### Data
 Form data can be collected without signing into the system. That is, both form structures and the data is stored locally in indexDB, synchronization with the backend database occurs on sign-in. This approach allows the system to run offline.  Data can be exported or imported into the system using csv templates. Furthermore, each form comes with its own API which can be used to collect data from other sources then the form itself.
 
 ### Sharing
