@@ -1,4 +1,24 @@
-Formloco is an attempt to provide an open-source platform for the creation, sharing and analysis of data. In short, Open Source Data Digitalization. The project started as an experiment to help a friend and turned into a platform that can be deployed, maintained and extended as required, I hope you find useful.
+Formloco is an attempt to provide an open-source platform for the creation, sharing and analysis of data delivered in a zero to low-code environment. The project started as an experiment to help a friend and turned into a platform that can be deployed, maintained and extended as required, I hope you find useful.
+
+# Getting Started
+
+At its core, formloco is a form management and design system, with a few added features. 
+
+The basis of the system is a form. A form is a structure that holds data. Forms do not store data, rather they are responsible for collecting and saving it. To collect data, we launch forms. Data is stored in a database. 
+
+Here are some other things that you should know about our forms. 
+
+* Forms can be shared with other people. Forms can be launched by sending a person a tokenized link or by signing into formloco. Forms can be further protected with a PIN, if required.
+* Forms are comprised of controls, like text boxes and dropdown lists, file upload, etc. Each control collects data in its own unique way. And each control is configurable by you.
+* Forms use lookup lists on searches and dropdowns to enforce good data entry practices. Lookup list data can be stored and managed in formloco, just like any other form or a lookup list can source its data from a connector, such as Quickbooks.
+* Each form comes with a fully documented, secure API. If you don’t know what an API is, is just a fancy name for a way to access your forms and data from outside of formloco.
+* Data can be imported and exported from your forms via CSV files or data can be updated real-time from other systems via the API. For example, you could have a form connected to a compressor in the field that sends pressure readings to your form on the interval of your choosing.
+* Forms can be saved as templates and the imported into your form library. Each template is simply a json file that holds the meta-data required to run the form.
+* Once a form has data stored to it, you cannot change its structure. You can however, update form labels and control organization. If you need to change the structure, you can simply save the form as a different version, make your changes and then publish the new form.
+
+You may notice that when you first run formloco, you don’t have to sign up. In fact, you can run formloco locally on your computer, if you want to. This is because the system uses a local database to store form structures and data. Of course, signing in does have some benefits, such as form sharing and data backup.
+
+Each time you sign in, any data that is stored locally is synced to the formloco cloud. In addition, any form additions or changes are also synced to the cloud. Forms are always stored locally.
 
 # System Architecture & Technology Stack
 
